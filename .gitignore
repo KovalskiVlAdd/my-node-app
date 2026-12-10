@@ -1,3 +1,7 @@
 node_modules/
 .env
 .DS_Store
+source_*/
+backup_*/
+data_*.txt
+processed_*.txt
