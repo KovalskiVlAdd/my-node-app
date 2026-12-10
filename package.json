@@ -1,8 +1,10 @@
 {
-  "name": "my-node-app",
+  "name": "lab12-event-loop",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "loop": "node event-loop-demo.js",
+    "tracker": "node userTracker.js"
   }
 }
